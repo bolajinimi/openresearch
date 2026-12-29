@@ -1,83 +1,96 @@
-# OpenResearch
+# Quisentrax
 
-**An open-source, agentic research intelligence platform.**
+**Open Intelligence. Evidence-Driven Discovery.**
 
-OpenResearch aims to turn large volumes of information into structured, evidence-backed research. It will help people collect information from the web and documents, process and organize that information, retrieve relevant evidence, and produce transparent research reports with traceable citations.
+Quisentrax is an open-source AI research and data intelligence platform designed to collect, process, organize, analyze, and synthesize information into structured, evidence-backed insights.
 
-> **Project status:** Early development / product foundation. The roadmap describes intended capabilities; not all features are implemented yet.
+It combines data engineering, retrieval-augmented generation (RAG), and agentic AI workflows to transform fragmented information into reliable, traceable knowledge.
+
+> **Project status:** Early development. The initial Python and FastAPI foundation is under construction. Capabilities described in the roadmap are planned, not necessarily implemented.
 
 ## Vision
 
-Build a self-hostable, API-first platform for the research lifecycle:
+Build an extensible, self-hostable intelligence platform supporting the complete research lifecycle:
 
-1. Define a research question and objectives.
+1. Define research questions and objectives.
 2. Discover and collect information from permitted web sources, documents, and APIs.
-3. Extract, normalize, deduplicate, and store source material.
-4. Organize knowledge for search and retrieval.
-5. Analyze evidence, compare findings, and identify gaps or contradictions.
-6. Generate structured reports with citations back to source material.
+3. Extract, normalize, deduplicate, and preserve source material.
+4. Organize information for keyword and semantic retrieval.
+5. Analyze evidence, identify patterns, contradictions, and knowledge gaps.
+6. Generate structured reports with traceable citations.
 
-## Product principles
+## Core Capabilities
 
-- **Evidence first:** important claims should be traceable to their supporting sources.
-- **Transparent research:** make source material and research execution inspectable.
-- **Human control:** keep users in control of scope, source selection, and consequential actions.
-- **Composable architecture:** expose capabilities through clear APIs and modular components.
-- **Practical AI:** use deterministic software for predictable data processing and LLMs where semantic reasoning adds value.
-- **Self-hostable:** prioritize an approachable local development and deployment experience.
+Planned capabilities include:
 
-## Planned capabilities
+- **Data acquisition:** Web crawling, URL ingestion, document processing, and external API integrations.
+- **Data processing:** Extraction, normalization, deduplication, and metadata enrichment.
+- **Knowledge management:** Persistent source storage, provenance tracking, and document organization.
+- **Semantic retrieval:** Embeddings, vector search, and retrieval-augmented generation (RAG).
+- **Agentic research:** AI agents for planning, investigation, analysis, and synthesis.
+- **Evidence verification:** Source-grounded answers and citation generation.
+- **Multi-agent orchestration:** Specialized agents collaborating on complex research tasks.
+- **Extensibility:** Model Context Protocol (MCP) integrations and external tools.
+- **Evaluation and observability:** Measuring research quality, agent performance, and system reliability.
 
-- Research project and source management
-- Web and document ingestion
-- Extraction, normalization, and deduplication pipelines
-- Persistent source storage and provenance
-- Embeddings, semantic retrieval, and RAG
-- Agentic research planning and execution
-- Evidence verification and citation generation
-- Evaluation, observability, and workflow improvement
-- Extensible integrations, including MCP
+## Architecture Principles
 
-These are roadmap items, not claims about the current implementation.
+- **Evidence first:** Important claims should be traceable to supporting sources.
+- **Transparency:** Research processes and intermediate results should be inspectable.
+- **Human control:** Users remain in control of research scope and consequential actions.
+- **Modularity:** Components should have clear responsibilities and interfaces.
+- **Deterministic processing:** Use conventional software for predictable data transformations and LLMs where reasoning adds value.
+- **Provider independence:** Avoid unnecessary dependence on a single LLM provider.
+- **Self-hostability:** Prioritize accessible local development and deployment.
 
-## Initial technology direction
+## Technology Stack
 
-The initial implementation is expected to use:
+| Layer | Technology |
+| --- | --- |
+| Language | Python |
+| Package management | uv |
+| API | FastAPI |
+| Validation | Pydantic |
+| ORM | SQLModel / SQLAlchemy |
+| Migrations | Alembic |
+| Database | PostgreSQL |
+| Vector search | pgvector |
+| Background processing | Redis and Python task queue |
+| AI orchestration | To be evaluated |
+| Testing | Pytest |
+| Linting and formatting | Ruff |
 
-- Python and [uv](https://docs.astral.sh/uv/) for development and dependency management
-- [FastAPI](https://fastapi.tiangolo.com/) and Pydantic for the API and validation
-- PostgreSQL for application and source data
-- SQLModel / SQLAlchemy and Alembic for persistence and migrations
-- pgvector for vector search
-- Trafilatura and other fit-for-purpose parsers for content extraction
-- Redis-backed background processing as ingestion workloads grow
-- Provider-independent LLM integrations
+Technology choices may evolve as requirements are validated.
 
-Specific components may change as requirements are validated.
+## Getting Started
 
-## Development roadmap
+See [DEVELOPMENT.md](DEVELOPMENT.md) for prerequisites, environment setup, running the application, and development commands.
 
-The project is being developed incrementally:
+## Development Roadmap
 
 1. **Platform foundation:** API, configuration, database, migrations, and project management.
-2. **Data acquisition:** source management, URL fetching, and document ingestion.
-3. **Processing pipeline:** extraction, normalization, deduplication, and provenance.
-4. **Knowledge and retrieval:** chunking, embeddings, vector search, and RAG.
-5. **Research workflows:** planning, evidence synthesis, verification, and report generation.
-6. **Advanced capabilities:** multi-agent collaboration, MCP integrations, evaluation, and observability.
-
-## Getting started
-
-The project is currently in its foundation phase. Setup instructions will be added as the first runnable application and development environment are committed.
-
-## Responsible data collection
-
-OpenResearch is intended to collect and process information responsibly. Deployments and users must respect applicable laws, copyright, website terms, robots directives, rate limits, privacy requirements, and source-specific access restrictions. Do not use the platform to bypass authentication, paywalls, or technical access controls.
+2. **Data acquisition:** Source management, URL fetching, and document ingestion.
+3. **Processing pipeline:** Extraction, normalization, deduplication, and provenance.
+4. **Knowledge and retrieval:** Chunking, embeddings, vector search, and RAG.
+5. **Research workflows:** Planning, evidence synthesis, verification, and report generation.
+6. **Advanced AI capabilities:** Multi-agent collaboration, MCP integrations, evaluation, observability, and workflow improvement.
 
 ## Contributing
 
-Contributions, bug reports, and thoughtful feature proposals will be welcome as the project becomes runnable. Until contribution guidelines are published, please open an issue to discuss substantial changes before submitting a pull request.
+We welcome contributions!
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting changes.
+
+For engineering setup and architecture conventions, see [DEVELOPMENT.md](DEVELOPMENT.md).
+
+## Responsible Data Collection
+
+Quisentrax is intended to collect and process information responsibly.
+
+Users and deployments must respect applicable laws, copyright, website terms, robots directives, rate limits, privacy requirements, and source-specific access restrictions.
+
+The platform must not be used to bypass authentication, paywalls, or technical access controls.
 
 ## License
 
-OpenResearch is licensed under the [Apache License 2.0](LICENSE).
+Quisentrax is licensed under the Apache License 2.0. See [LICENSE](LICENSE) for details.
