@@ -38,6 +38,15 @@ Environment variables should use uppercase names corresponding to Settings field
 
 ## 4. Run the Application
 
+Start PostgreSQL in the background and wait for it to become healthy:
+
+```bash
+docker compose up -d db
+docker compose ps
+```
+
+The connection URL is configured with `DATABASE_URL` in `.env`. The example values are for local development only; use a different password for any shared or deployed environment.
+
 Start the development server:
 
 ```bash
@@ -49,6 +58,14 @@ Endpoints:
 - API: <http://127.0.0.1:8000>
 - Swagger: <http://127.0.0.1:8000/docs>
 - Health: <http://127.0.0.1:8000/health>
+
+Stop PostgreSQL and keep its data:
+
+```bash
+docker compose down
+```
+
+To remove the database volume and all local database data, run `docker compose down -v`.
 
 ## 5. Project Structure
 
