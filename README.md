@@ -80,4 +80,4 @@ Contributions, bug reports, and thoughtful feature proposals will be welcome as 
 
 ## License
 
-The project license is to be finalized before the first public release. Until a license is added, no permissions beyond those granted by applicable law should be assumed.
+OpenResearch is licensed under the [Apache License 2.0](LICENSE).
