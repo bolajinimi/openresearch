@@ -41,7 +41,7 @@ Environment variables should use uppercase names corresponding to Settings field
 Start PostgreSQL in the background and wait for it to become healthy:
 
 ```bash
-docker compose up -d db
+docker compose up -d quisentrax_db
 docker compose ps
 ```
 
